@@ -1,0 +1,179 @@
+### User 1: **Data Scientist**
+- **Task 1: Analyze bike usage patterns across different times of the day.**
+    - Question 1: What are the peak hours for bike usage, and how do they vary by day of the week?
+    - Question 2: How does weather impact bike usage during morning vs. evening peak times?
+    - Question 3: Are there specific times where bike usage significantly drops or spikes, and what factors contribute to these changes?
+    - Question 4: What demographic factors (e.g., age, gender) correlate with usage patterns throughout the day?
+    - Question 5: How do special events or holidays influence bike-sharing usage compared to regular weekdays?
+
+- **Task 2: Build a predictive model for future bike rentals.**
+    - Question 1: What features are most important for accurately predicting bike rentals?
+    - Question 2: How can we account for seasonal variations when training our model?
+    - Question 3: What evaluation metrics will provide the best insight into the model's accuracy?
+    - Question 4: How does model performance differ when using different machine learning algorithms?
+    - Question 5: In what scenarios might our predictive model fail, and how can we mitigate these risks?
+
+- **Task 3: Compare usage of different bike types (e.g., regular vs. electric bikes).**
+    - Question 1: What percentage of total rentals are attributed to electric bikes during the peak season?
+    - Question 2: Are there notable demographic differences in users of electric bikes compared to regular bikes?
+    - Question 3: How does the duration of rentals differ between bike types, and what implications does that have for fleet management?
+    - Question 4: Do electric bikes see more usage during inclement weather than regular bikes?
+    - Question 5: How do user preferences for bike types shift across different times of the year?
+
+- **Task 4: Evaluate the performance of different bike stations.**
+    - Question 1: Which bike stations have the highest rental rates, and how does this correlate with their location?
+    - Question 2: Are there any stations that frequently experience shortages or surpluses of bikes? 
+    - Question 3: How can the layout of the city (e.g., parks, tourist areas) influence bike station performance?
+    - Question 4: What patterns of bike movement (in and out) can be identified at poorly performing stations?
+    - Question 5: How does maintenance and bike availability impact usage at certain stations?
+
+- **Task 5: Create visualizations to communicate findings to stakeholders.**
+    - Question 1: Which visualization types best represent bike usage trends over time?
+    - Question 2: How can geographic data be effectively visualized to show bike station performance?
+    - Question 3: What potential storytelling techniques can enhance the narrative of data findings in presentations?
+    - Question 4: How can we visually represent anomalies in data trends for better understanding?
+    - Question 5: What tools are best suited for creating interactive visualizations for stakeholders?
+
+### User 2: **City Planner**
+- **Task 1: Develop infrastructure recommendations based on bike usage data.**
+    - Question 1: What areas of the city show the highest demand for bike lanes based on rental data?
+    - Question 2: How can we address congestion issues resulting from popular bike routes?
+    - Question 3: Are there specific neighborhoods where increased bike-sharing opportunities would reduce traffic?
+    - Question 4: How can bike connectivity between popular destinations be improved based on usage patterns?
+    - Question 5: What impact would adding additional bike racks at peak stations have on user engagement?
+
+- **Task 2: Assess the environmental impact of bike-sharing on urban traffic.**
+    - Question 1: How does the increase in bike usage correlate with decreased vehicle congestion?
+    - Question 2: What metrics are available to quantify the environmental benefits of increased biking?
+    - Question 3: How can bike-sharing systems be integrated into public transport to maximize sustainable travel?
+    - Question 4: What patterns exist between areas with heavy bike traffic and those with poor air quality?
+    - Question 5: How can we project future environmental impacts as bike rents increase over the years?
+
+- **Task 3: Identify demographic trends in bike rental usage for city services.**
+    - Question 1: Which demographics are most engaged with bike rentals, and how should this inform city services?
+    - Question 2: Are there gaps in bike access for lower-income neighborhoods?
+    - Question 3: How do rental trends change with various cultural events, and how should city services plan for these?
+    - Question 4: What is the typical profile of a bike renter in our city, and how can this data help develop community programs?
+    - Question 5: How can the city target outreach programs for potential new bike users?
+
+- **Task 4: Plan seasonal service improvements based on data.**
+    - Question 1: When should seasonal bike rentals peak, and how can we prepare?
+    - Question 2: What adjustments should be made to bike fees during high-demand periods?
+    - Question 3: How can weather data inform seasonal service requests?
+    - Question 4: What outreach efforts would best inform citizens of new seasonal services?
+    - Question 5: How might holiday events influence planned service changes?
+
+- **Task 5: Monitor and evaluate the effectiveness of public biking campaigns.**
+    - Question 1: How can we measure the effectiveness of new biking promotions introduced this year?
+    - Question 2: What metrics should be followed to assess long-term adoption of biking?
+    - Question 3: How closely are our public biking campaigns aligned with neighborhood demographics?
+    - Question 4: What lessons can be learned from past biking campaigns to improve future outreach?
+    - Question 5: How can qualitative data from users provide insights into effective promotional strategies?
+
+### User 3: **Transport Policy Researcher**
+- **Task 1: Analyze policy impact on bike-sharing usage.**
+    - Question 1: How have recent policy changes influenced bike-sharing patterns in the city?
+    - Question 2: What specific policies have resulted in statistically significant increases or decreases in bike usage?
+    - Question 3: How can comparative analysis with other cities with similar biking policies enhance our understanding?
+    - Question 4: What demographic changes have occurred in bike-sharing usage following policy implementation?
+    - Question 5: How do bike rental usage trends align with local traffic accidents post-policy change?
+
+- **Task 2: Conduct feasibility studies for new bike-sharing initiatives.**
+    - Question 1: What preliminary research data supports introducing bike stations in underserved areas?
+    - Question 2: How feasible are new bike-sharing models that include electric bike rentals based on current usage statistics?
+    - Question 3: What financial analysis needs to be conducted regarding potential profit margins of expanded bike-sharing initiatives?
+    - Question 4: How can community feedback improve the feasibility of a new bike-sharing initiative?
+    - Question 5: How do existing biking trends forecast public interest in new bike-sharing models?
+
+- **Task 3: Evaluate the effectiveness of bike-sharing systems on community health.**
+    - Question 1: What correlation exists between increased bike-sharing usage and community health outcomes over time?
+    - Question 2: How does bike-sharing relate to general public health initiatives in the area?
+    - Question 3: What metrics should be tracked to measure the impact of bike-sharing on health?
+    - Question 4: Are there specific geographic areas experiencing measurable health benefits from bike-sharing?
+    - Question 5: How can policymakers use this data to further promote biking as a viable transportation option?
+
+- **Task 4: Develop recommendations for sustainable urban transport projects.**
+    - Question 1: What current trends in bike-sharing should inform future sustainable urban transport projects?
+    - Question 2: How viable is the integration of bike repair stations in high-traffic bike-sharing areas?
+    - Question 3: What lessons can be drawn from failed projects in order to inform recommendations for future policies?
+    - Question 4: Are there evident gaps in the bike-sharing network that require immediate attention for sustainability?
+    - Question 5: How can community engagement shape the development of sustainable urban transport initiatives?
+
+- **Task 5: Publish research findings to influence policy decisions.**
+    - Question 1: How can research findings from bike-sharing studies ethically influence transport policies?
+    - Question 2: What methodologies are best suited to ensure transparency in reporting findings?
+    - Question 3: How can research findings be presented to enhance stakeholder engagement?
+    - Question 4: What strategies are effective for disseminating results from bike-sharing studies to policymakers?
+    - Question 5: How can visual data be leveraged to support written reports on bike-sharing research?
+
+### User 4: **Environmental Activist**
+- **Task 1: Advocate for increased investment in bike infrastructure.**
+    - Question 1: How can data on bike-sharing usage be harnessed to build a compelling case for more biking infrastructure?
+    - Question 2: What success stories from other cities can we reference to advocate for similar investments?
+    - Question 3: How can we identify and present data correlating bike usage with environmental improvements?
+    - Question 4: What strategies can be utilized to engage local government in discussing increased biking investments?
+    - Question 5: How can bike-sharing data provide insight into public engagement levels with sustainable transport?
+
+- **Task 2: Organize community events promoting bike use.**
+    - Question 1: What data should be highlighted to galvanize public interest in upcoming biking events?
+    - Question 2: How can we utilize bike usage statistics to better design our community bike events?
+    - Question 3: What partnerships can be formed with local businesses to enhance event visibility and participation?
+    - Question 4: How should we measure the event's impact on local bike usage post-event?
+    - Question 5: What types of outreach will ensure we attract a diverse range of attendees?
+
+- **Task 3: Participate in public discussions about urban development.**
+    - Question 1: How can bike-sharing metrics be presented as critical data in urban development discussions?
+    - Question 2: What trends in bike rentals should policymakers be informed about during development planning?
+    - Question 3: Are there specific demographic details that need to be featured to highlight community perspectives?
+    - Question 4: How can we effectively communicate the correlation between biking and reduced carbon footprints to stakeholders?
+    - Question 5: What common misunderstandings about biking and urban planning can be countered with data?
+
+- **Task 4: Collaborate with local organizations to promote sustainable transport.**
+    - Question 1: How can bike-sharing data be shared effectively with local organizations to promote collaboration?
+    - Question 2: What shared goals can be established between our organization and local NGOs to encourage biking?
+    - Question 3: How can our messaging about sustainable transport appeal to a broader audience using biking data?
+    - Question 4: What events can we coordinate that amalgamate local organizations' resources and data on biking?
+    - Question 5: How can mutual support between organizations help amplify community engagement in transport sustainability initiatives?
+
+- **Task 5: Develop educational programs about the environment and biking.**
+    - Question 1: What age groups should our educational programs target based on bike-sharing demographic trends?
+    - Question 2: How can real-world examples of environmental benefits from biking be included in our educational materials?
+    - Question 3: What methods of evaluation can measure the success of our educational programs related to biking?
+    - Question 4: Are there specific partnerships that can enhance the credibility of our educational initiatives?
+    - Question 5: What types of metrics can be incorporated into the curriculum to further engage students and community members?
+
+### User 5: **Business Analyst**
+- **Task 1: Investigate the economic viability of expanding the bike-sharing service.**
+    - Question 1: What key performance indicators should be analyzed to gauge the service's economic performance?
+    - Question 2: How do trends in rental frequency correlate with seasonal pricing strategies?
+    - Question 3: What market analysis data can provide insight into expansions in underserved locales?
+    - Question 4: How should user feedback be integrated into the economic analysis process?
+    - Question 5: What financial models could predict profitability for new service areas?
+
+- **Task 2: Model pricing strategies to increase revenue.**
+    - Question 1: What pricing models have yielded successful results in similar bike-sharing programs?
+    - Question 2: How can we scaffold pricing strategies around user demographics and peak usage?
+    - Question 3: What data points can help identify optimal discount structures for users?
+    - Question 4: How do changes in pricing impact long-term user loyalty and satisfaction?
+    - Question 5: What competitive analysis should be undertaken to assert financial advantages in pricing?
+
+- **Task 3: Report quarterly trends to stakeholders.**
+    - Question 1: What metrics should be tracked to effectively depict the quarterly usage trends?
+    - Question 2: How can user engagement levels influence decisions on service changes?
+    - Question 3: What visualizations can best showcase growth trends in bike rentals to stakeholders?
+    - Question 4: How should seasonal factors be contextualized in quarterly reports?
+    - Question 5: What narrative techniques can enhance the storytelling aspect of the report?
+
+- **Task 4: Assess the financial implications of bike maintenance.**
+    - Question 1: What are the most common maintenance issues reported, and what is their financial impact?
+    - Question 2: How often should maintenance schedules be adjusted based on usage data?
+    - Question 3: What data can highlight the cost-benefit ratio of proactive vs. reactive maintenance strategies?
+    - Question 4: How can maintenance data improve overall fleet management efficiency?
+    - Question 5: In what ways can technology enhance our tracking of maintenance costs?
+
+- **Task 5: Analyze customer behavior to enhance service offerings.**
+    - Question 1: What data can be used to create customer profiles based on rental history?
+    - Question 2: Are there identifiable trends that could lead to new service offerings?
+    - Question 3: How can we segment the customer base to tailor communications and promotions?
+    - Question 4: What behavioral metrics should inform the development of loyalty programs?
+    - Question 5: How does geographic data influence customer behavior and preferences?

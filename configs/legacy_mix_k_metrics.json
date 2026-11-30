@@ -1,0 +1,20 @@
+{
+  "dataset": "mix",
+  "source": "legacy-paper-figure-4",
+  "provenance": {
+    "figure": "Figure 4",
+    "figure_file": "CGS_RAG/img/t2.png",
+    "evaluation_root": "LightRAG-Community/mix-k-change",
+    "note": "Legacy Mix values used in the original paper. The k=200 point is preserved from the paper figure because the legacy mix-200 directory contains no evaluation output."
+  },
+  "results": [
+    {"k": 50, "Comprehensiveness": 55.2, "Diversity": 77.6, "Empowerment": 63.2, "Overall Winner": 61.6},
+    {"k": 100, "Comprehensiveness": 60.0, "Diversity": 82.4, "Empowerment": 68.8, "Overall Winner": 67.2},
+    {"k": 150, "Comprehensiveness": 57.6, "Diversity": 77.6, "Empowerment": 64.0, "Overall Winner": 64.0},
+    {"k": 200, "Comprehensiveness": 58.4, "Diversity": 81.6, "Empowerment": 66.4, "Overall Winner": 64.8},
+    {"k": 250, "Comprehensiveness": 57.6, "Diversity": 79.2, "Empowerment": 63.2, "Overall Winner": 63.2},
+    {"k": 300, "Comprehensiveness": 59.2, "Diversity": 80.8, "Empowerment": 64.8, "Overall Winner": 64.0},
+    {"k": 350, "Comprehensiveness": 56.8, "Diversity": 80.8, "Empowerment": 64.0, "Overall Winner": 62.4},
+    {"k": 400, "Comprehensiveness": 55.2, "Diversity": 78.4, "Empowerment": 59.2, "Overall Winner": 57.6}
+  ]
+}

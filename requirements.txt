@@ -1,0 +1,25 @@
+accelerate
+aioboto3
+aiohttp
+
+# database packages
+graspologic
+hnswlib
+nano-vectordb
+neo4j
+networkx
+numpy
+ollama
+openai
+oracledb
+pydantic
+pyvis
+tenacity
+tqdm
+# lmdeploy[all]
+
+# LLM packages
+tiktoken
+torch
+transformers
+xxhash
