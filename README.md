@@ -2,7 +2,7 @@
 
 This directory is the new experiment workspace. The existing
 `LightRAG-Community` project remains unchanged.
-
+![CGSRAG Overview](figures/CGSRAG_framework.png)
 The workspace separates three experiment families:
 
 - `k-experiments`: community-count experiments over the configured k list.
